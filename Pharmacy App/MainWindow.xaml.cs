@@ -43,7 +43,8 @@ namespace Pharmacy_App
              * 
              * Returns: none
              */
-            new SoundPlayer("click.wav").Play();
+            var clickSound = new SoundPlayer(Pharmacy_App.Properties.Resources.click);
+            clickSound.Play();
             String tag = ((Button)sender).Tag.ToString();
             Label drugName;
             Label labelToIncr;
@@ -91,7 +92,8 @@ namespace Pharmacy_App
              * 
              * Returns: none
              */
-            new SoundPlayer("click.wav").Play();
+            var clickSound = new SoundPlayer(Pharmacy_App.Properties.Resources.click);
+            clickSound.Play();
             String tag = ((Button)sender).Tag.ToString();
             Label drugName;
             Label labelToIncr;
