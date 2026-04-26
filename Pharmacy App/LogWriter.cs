@@ -11,7 +11,7 @@ namespace Pharmacy_App
 {
     public static class LogWriter
     {
-        public static string m_exePath = System.IO.Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
+        public static string m_exePath = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
         public static string filename = "DrugIncrementTest";
 
         public static void CreateLog()
