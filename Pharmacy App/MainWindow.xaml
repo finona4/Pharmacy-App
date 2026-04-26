@@ -1,0 +1,223 @@
+﻿<Window
+    x:Class="Pharmacy_App.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Pharmacy_App"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="800"
+    Height="450">
+    <Grid
+        x:Name="MainGrid"
+        Width="800"
+        Height="450">
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                <GradientStop Offset="0.993" Color="#FFCFF6FF" />
+                <GradientStop Offset="0.323" Color="White" />
+                <GradientStop Offset="0.893" Color="#FFC0E0E8" />
+                <GradientStop Offset="0" Color="#FF99E2F3" />
+            </LinearGradientBrush>
+        </Grid.Background>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300" />
+            <ColumnDefinition Width="200" />
+            <ColumnDefinition Width="100" />
+            <ColumnDefinition Width="200" />
+        </Grid.ColumnDefinitions>
+        <Border
+            Grid.Row="0"
+            Grid.Column="0"
+            Grid.ColumnSpan="4"
+            CornerRadius="10">
+            <Border.Effect>
+                <DropShadowEffect
+                    BlurRadius="20"
+                    Direction="270"
+                    Opacity="0.4" />
+            </Border.Effect>
+            <StackPanel>
+                <StackPanel.Background>
+                    <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                        <GradientStop Color="#FFB5E8EA" />
+                        <GradientStop Offset="1" Color="White" />
+                    </LinearGradientBrush>
+                </StackPanel.Background>
+                <TextBlock
+                    Margin="20,5,0,0"
+                    FontFamily="Lucida Sans"
+                    FontSize="36">
+                    <TextBlock.Foreground>
+                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                            <GradientStop Color="#FFA9A8D2" />
+                            <GradientStop Offset="1" Color="#FF7571F5" />
+                        </LinearGradientBrush>
+                    </TextBlock.Foreground>
+                    Drug Incrementer
+                </TextBlock>
+            </StackPanel>
+        </Border>
+
+        <StackPanel
+            Grid.Row="1"
+            Grid.Column="0"
+            Grid.ColumnSpan="2">
+            <StackPanel Orientation="Horizontal">
+                <Label x:Name="AcetoLabel" Style="{StaticResource DrugName}">
+                    Acetaminophen
+                </Label>
+                <Button Style="{StaticResource InfoButton}" Tag="Aceto" />
+            </StackPanel>
+
+            <TextBlock x:Name="AcetoDesc" Style="{StaticResource DrugDesc}">
+                It is metabolized primarily in the liver, with a typical adult dosage not exceeding 1,000 mg per dose or 4,000 mg in 24 hours.
+            </TextBlock>
+        </StackPanel>
+
+        <Label
+            x:Name="AcetoCountLabel"
+            Grid.Row="1"
+            Grid.Column="2"
+            Style="{StaticResource DrugCount}">
+            0
+        </Label>
+        <StackPanel
+            Grid.Row="1"
+            Grid.Column="3"
+            Orientation="Horizontal">
+            <Button
+                x:Name="AcetoIncrButton"
+                Click="IncrButtons_Click"
+                Style="{StaticResource UpButton}"
+                Tag="Aceto" />
+            <Button
+                x:Name="AcetoDecrButton"
+                Click="DecrButtons_Click"
+                Style="{StaticResource DownButton}"
+                Tag="Aceto" />
+        </StackPanel>
+
+        <StackPanel
+            Grid.Row="2"
+            Grid.Column="0"
+            Grid.ColumnSpan="2">
+            <StackPanel Orientation="Horizontal">
+                <Label x:Name="OxyLabel" Style="{StaticResource DrugName}">
+                    OxyContin
+                </Label>
+                <Button Style="{StaticResource InfoButton}" Tag="Oxy" />
+            </StackPanel>
+            <TextBlock x:Name="OxyDesc" Style="{StaticResource DrugDesc}">
+                Common side effects include constipation, nausea, drowsiness, and respiratory depression, with high doses posing a significant risk of fatal overdose.
+            </TextBlock>
+        </StackPanel>
+        <Label
+            x:Name="OxyCountLabel"
+            Grid.Row="2"
+            Grid.Column="2"
+            Style="{StaticResource DrugCount}">
+            0
+        </Label>
+        <StackPanel
+            Grid.Row="2"
+            Grid.Column="3"
+            Orientation="Horizontal">
+            <Button
+                x:Name="OxyIncrButton"
+                Click="IncrButtons_Click"
+                Style="{StaticResource UpButton}"
+                Tag="Oxy" />
+            <Button
+                x:Name="OxyDecrButton"
+                Click="DecrButtons_Click"
+                Style="{StaticResource DownButton}"
+                Tag="Oxy" />
+        </StackPanel>
+
+        <StackPanel
+            Grid.Row="3"
+            Grid.Column="0"
+            Grid.ColumnSpan="2">
+            <StackPanel Orientation="Horizontal">
+                <Label x:Name="IbuLabel" Style="{StaticResource DrugName}">
+                    Ibuprofen
+                </Label>
+                <Button Style="{StaticResource InfoButton}" Tag="Ibu" />
+            </StackPanel>
+            <TextBlock x:Name="IbuDesc" Style="{StaticResource DrugDesc}">
+                It is used primarily to treat fever, mild to moderate pain (including after surgery), painful menstruation, osteoarthritis, dental pain, headaches, and kidney stone pain.
+            </TextBlock>
+        </StackPanel>
+        <Label
+            x:Name="IbuCountLabel"
+            Grid.Row="3"
+            Grid.Column="2"
+            Style="{StaticResource DrugCount}">
+            0
+        </Label>
+        <StackPanel
+            Grid.Row="3"
+            Grid.Column="3"
+            Orientation="Horizontal">
+            <Button
+                x:Name="IbuIncrButton"
+                Click="IncrButtons_Click"
+                Style="{StaticResource UpButton}"
+                Tag="Ibu" />
+            <Button
+                x:Name="IbuDecrButton"
+                Click="DecrButtons_Click"
+                Style="{StaticResource DownButton}"
+                Tag="Ibu" />
+        </StackPanel>
+
+        <Button
+            x:Name="ResetButton"
+            Grid.Row="4"
+            Grid.Column="3"
+            Margin="10"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="ResetButton_Click"
+            Style="{StaticResource RegularButton}">
+            <Button.Background>
+                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                    <GradientStop Offset="1" Color="#FF3F97F8" />
+                    <GradientStop Offset="0" Color="#FFB3EAFF" />
+                </LinearGradientBrush>
+            </Button.Background>
+            Reset All
+        </Button>
+        <Button
+            x:Name="ViewLogButton"
+            Grid.Row="5"
+            Grid.Column="0"
+            Margin="20,0,10,20"
+            HorizontalAlignment="Left"
+            Click="ViewLogButton_Click"
+            Style="{StaticResource RegularButton}">
+            View Log
+        </Button>
+        <Button
+            x:Name="CloseButton"
+            Grid.Row="5"
+            Grid.Column="3"
+            Margin="0,0,30,20"
+            HorizontalAlignment="Right"
+            Click="CloseButton_Click"
+            Style="{StaticResource RegularButton}">
+            Close
+        </Button>
+
+    </Grid>
+
+</Window>

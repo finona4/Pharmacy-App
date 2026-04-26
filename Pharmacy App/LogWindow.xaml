@@ -1,0 +1,45 @@
+﻿<Window
+    x:Class="Pharmacy_App.LogWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Pharmacy_App"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="LogWindow"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <Grid
+        x:Name="LogGrid"
+        Width="750"
+        Height="400">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="350" />
+            <RowDefinition Height="50" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="550" />
+            <ColumnDefinition Width="200" />
+        </Grid.ColumnDefinitions>
+
+        <ScrollViewer Grid.ColumnSpan="2">
+            <TextBlock
+                x:Name="LogText"
+                FontSize="14"
+                Text="{Binding FileContent}"
+                TextWrapping="Wrap" />
+        </ScrollViewer>
+
+
+        <Button
+            x:Name="CloseButton"
+            Grid.Row="1"
+            Grid.Column="2"
+            Width="60"
+            Height="30"
+            Click="CloseButton_Click"
+            Cursor="Hand">
+            Close
+        </Button>
+    </Grid>
+</Window>
