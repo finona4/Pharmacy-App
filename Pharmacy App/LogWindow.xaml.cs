@@ -32,7 +32,7 @@ namespace Pharmacy_App
         }
         public void ReadLog()
         {
-            String filePathFull = fileDir + "\\" + filename + ".log";
+            String filePathFull = System.IO.Path.Combine(fileDir, filename + ".log");
             if (File.Exists(filePathFull))
             {
                 LogText.Text = File.ReadAllText(filePathFull);

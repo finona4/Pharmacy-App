@@ -27,7 +27,7 @@ namespace Pharmacy_App
 
         private void AddWarningText()
         {
-            WarningText.Text = $"There was an error with the Log File.\n{LogWriter.m_exePath + LogWriter.filename}.log";
+            WarningText.Text = $"There was an error with the Log File.\n{LogWriter.m_exePath + "\\" + LogWriter.filename}.log";
         }
 
         private void CloseButton_Click(object sender, RoutedEventArgs e)

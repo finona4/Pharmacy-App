@@ -9,7 +9,7 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="Button">
-                        <Image Source="/Icons/uparrow.png" />
+                        <Image Source="pack://application:,,,/Pharmacy App;component/Icons/uparrow.png" />
                     </ControlTemplate>
                 </Setter.Value>
             </Setter>
@@ -28,7 +28,7 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="Button">
-                        <Image Source="/Icons/downarrow.png" />
+                        <Image Source="pack://application:,,,/Pharmacy App;component/Icons/downarrow.png" />
                     </ControlTemplate>
                 </Setter.Value>
             </Setter>
@@ -47,7 +47,7 @@
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="Button">
-                        <Image Source="/Icons/information_icon.png" />
+                        <Image Source="pack://application:,,,/Pharmacy App;component/Icons/information_icon.png" />
                     </ControlTemplate>
                 </Setter.Value>
             </Setter>

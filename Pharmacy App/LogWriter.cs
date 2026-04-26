@@ -23,7 +23,7 @@ namespace Pharmacy_App
              */
             try
             {
-                File.WriteAllText(m_exePath + "\\" + filename + ".log", ""); //overwrites if existing, creates if not
+                File.WriteAllText(Path.Combine(m_exePath, filename + ".log"), ""); //overwrites if existing, creates if not
                 LogWrite("START");
             }
             catch (Exception ex)
@@ -43,7 +43,7 @@ namespace Pharmacy_App
              */
             try
             {
-                using (StreamWriter w = File.AppendText(m_exePath + "\\" + filename + ".log"))
+                using (StreamWriter w = File.AppendText(Path.Combine(m_exePath, filename + ".log")))
                 {
                     Log(logMessage, w);
                 }
